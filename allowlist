@@ -15,13 +15,13 @@
 ! @@||api.amazonalexa.com^
 ! @@||example-tracker.org^
 
-@@||facebook.com^$important
-@@||facebook.net^$important
-@@||fbcdn.net^$important
-@@||fbsbx.com^$important
-@@||fb.com^$important
-@@||fb.me^$important
-@@||messenger.com^$important
-@@||instagram.com^$important
-@@||cdninstagram.com^$important
-@@||ig.me^$important
+@@||facebook.com^
+@@||facebook.net^
+@@||fbcdn.net^
+@@||fbsbx.com^
+@@||fb.com^
+@@||fb.me^
+@@||messenger.com^
+@@||instagram.com^
+@@||cdninstagram.com^
+@@||ig.me^
