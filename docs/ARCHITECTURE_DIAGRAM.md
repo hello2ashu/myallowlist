@@ -1,7 +1,44 @@
-<!-- git-diagrams:c8e35f95c03e9a33 -->
+<!-- git-diagrams:v2:c8e35f95c03e9a33 -->
 # Architecture
 
 This repository contains a simple allowlist implementation. It manages a collection of permitted identifiers or entities, likely used for access control or filtering purposes.
+
+## Overview
+
+```mermaid
+%%{init: {"theme": "default", "themeVariables": {"lineColor": "#1f2937", "clusterBkg": "#f7f7f7", "clusterBorder": "#d4d4d8", "edgeLabelBackground": "#f0e6ff"}, "flowchart": {"curve": "basis", "nodeSpacing": 32, "rankSpacing": 58}}}%%
+flowchart TD
+  subgraph CANVAS[" "]
+  direction TD
+  subgraph G1["Storage"]
+    n0[("Allowlist Data Store<br/>[allowlist]")]:::k_datastore
+  end
+  subgraph G2["Consumers"]
+    n1(("External System")):::k_client
+  end
+  n1 -->|"queries permitted entries"| n0
+  end
+  style CANVAS fill:#f0e6ff,stroke:#f0e6ff
+  classDef k_client fill:#e0e7ff,stroke:#4f46e5,color:#312e81
+  classDef k_external fill:#e0e7ff,stroke:#4f46e5,color:#312e81
+  classDef dir fill:#e0e7ff,stroke:#4f46e5,color:#312e81
+  classDef ext fill:#e0e7ff,stroke:#4f46e5,color:#312e81
+  classDef k_service fill:#dbeafe,stroke:#2563eb,color:#172554
+  classDef repo fill:#dbeafe,stroke:#2563eb,color:#172554
+  classDef svc fill:#dbeafe,stroke:#2563eb,color:#172554
+  classDef k_provider fill:#fef3c7,stroke:#d97706,color:#78350f
+  classDef db fill:#fef3c7,stroke:#d97706,color:#78350f
+  classDef k_datastore fill:#ccfbf1,stroke:#0f766e,color:#134e4a
+  classDef k_sync fill:#dcfce7,stroke:#16a34a,color:#14532d
+  classDef tool fill:#dcfce7,stroke:#16a34a,color:#14532d
+  classDef k_job fill:#ffe4e6,stroke:#e11d48,color:#881337
+  classDef k_config fill:#f8fafc,stroke:#334155,color:#0f172a
+  classDef k_other fill:#f8fafc,stroke:#334155,color:#0f172a
+  classDef file fill:#f8fafc,stroke:#334155,color:#0f172a
+  classDef more fill:#fff8c5,stroke:#d4a72c,color:#4d2d00
+```
+
+## Compact view
 
 ```mermaid
 flowchart TD
