@@ -1,0 +1,8 @@
+! Title: Anti-adblock popup blocklist (Pi-hole and AdGuard Home)
+! Format: ||domain^ blocks the domain and all its subdomains.
+
+! Google Funding Choices (ad blocking and consent messages)
+||fundingchoicesmessages.google.com^
+
+! Blockthrough (ad block recovery)
+||btloader.com^
