@@ -64,3 +64,27 @@
 @@||perplexity.ai^
 @@||copilot.microsoft.com^
 @@||cohere.com^
+
+@@||firewalla.encipher.io^
+
+! Syncthing discovery and relays
+@@||syncthing.net^
+
+! GitHub raw files (this allowlist and the regex list)
+@@||raw.githubusercontent.com^
+
+! Examples: remove the leading "! " only if something breaks
+! @@||api.amazonalexa.com^
+! @@||example-tracker.org^
+
+@@||facebook.com^
+@@||facebook.net^
+@@||fbcdn.net^
+@@||fbsbx.com^
+@@||fb.com^
+@@||fb.me^
+@@||messenger.com^
+@@||instagram.com^
+@@||cdninstagram.com^
+@@||ig.me^
+@@||stats.ashish-syn-nas.synology.me^
