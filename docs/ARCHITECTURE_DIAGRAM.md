@@ -1,7 +1,7 @@
-<!-- git-diagrams:v2:c8b167e97aaff81a -->
+<!-- git-diagrams:v2:700c8db96a109d2d -->
 # Architecture
 
-This repository contains simple data files defining allowlist and blocklist entries. It serves as a static dataset or configuration source for filtering mechanisms. The files are read by external systems to enforce access control or filtering rules.
+This repository contains simple data lists for access control, consisting of allowlist and blocklist files. These list files are read or processed by external systems or services to enforce security and access policies. The repository structure is minimal and contains no active code runtime files.
 
 ## Overview
 
@@ -10,15 +10,15 @@ This repository contains simple data files defining allowlist and blocklist entr
 flowchart TD
   subgraph CANVAS[" "]
   direction TD
-  subgraph G1["Data Files"]
-    n0["Allowlist Data<br/>[allowlist]"]:::k_config
-    n1["Blocklist Data<br/>[blocklist]"]:::k_config
+  subgraph G1["Lists"]
+    n0[("Allowlist Data File<br/>[allowlist]")]:::k_datastore
+    n1[("Blocklist Data File<br/>[blocklist]")]:::k_datastore
   end
-  subgraph G2["Consumers"]
-    n2(("External Consumer System")):::k_client
+  subgraph G2["External Consumers"]
+    n2["External Consumer Service"]:::k_external
   end
-  n2 -->|"reads allowlist data"| n0
-  n2 -->|"reads blocklist data"| n1
+  n2 -->|"reads allowlist"| n0
+  n2 -->|"reads blocklist"| n1
   end
   style CANVAS fill:#f0e6ff,stroke:#f0e6ff
   classDef k_client fill:#e0e7ff,stroke:#4f46e5,color:#312e81
@@ -44,15 +44,15 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-  subgraph G1["Data Files"]
-    n0["Allowlist Data<br/>[allowlist]"]:::k_config
-    n1["Blocklist Data<br/>[blocklist]"]:::k_config
+  subgraph G1["Lists"]
+    n0[("Allowlist Data File<br/>[allowlist]")]:::k_datastore
+    n1[("Blocklist Data File<br/>[blocklist]")]:::k_datastore
   end
-  subgraph G2["Consumers"]
-    n2(("External Consumer System")):::k_client
+  subgraph G2["External Consumers"]
+    n2["External Consumer Service"]:::k_external
   end
-  n2 -->|"reads allowlist data"| n0
-  n2 -->|"reads blocklist data"| n1
+  n2 -->|"reads allowlist"| n0
+  n2 -->|"reads blocklist"| n1
   classDef k_client fill:#2e1065,stroke:#a78bfa,color:#ede9fe
   classDef k_service fill:#1e1b4b,stroke:#818cf8,color:#e0e7ff,stroke-width:2px
   classDef k_provider fill:#422006,stroke:#d4a72c,color:#fef3c7
