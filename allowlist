@@ -1,32 +1,3 @@
-! Title: Home allowlist (Pi-hole and AdGuard Home)
-! Format: @@||domain^ allows the domain and all its subdomains.
-! Add only what you see blocked in a Query Log and actually need.
-
-! Firewalla cloud service
-@@||firewalla.encipher.io^
-
-! Syncthing discovery and relays
-@@||syncthing.net^
-
-! GitHub raw files (this allowlist and the regex list)
-@@||raw.githubusercontent.com^
-
-! Examples: remove the leading "! " only if something breaks
-! @@||api.amazonalexa.com^
-! @@||example-tracker.org^
-
-@@||facebook.com^
-@@||facebook.net^
-@@||fbcdn.net^
-@@||fbsbx.com^
-@@||fb.com^
-@@||fb.me^
-@@||messenger.com^
-@@||instagram.com^
-@@||cdninstagram.com^
-@@||ig.me^
-@@||stats.ashish-syn-nas.synology.me^
-
 ! --- Google Gemini & AI Studio ---
 @@||gemini.google.com^
 @@||gemini.google^
@@ -52,6 +23,21 @@
 @@||hf.co^
 @@||pollinations.ai^
 
+! --- Upstream Inference & Free-Tier Hosts ---
+@@||nvidia.com^
+@@||integrate.api.nvidia.com^
+@@||build.nvidia.com^
+@@||scaleway.com^
+@@||api.scaleway.ai^
+@@||deepinfra.com^
+@@||api.deepinfra.com^
+@@||cerebras.ai^
+@@||api.cerebras.ai^
+@@||api.cloudflare.com^
+@@||gateway.ai.cloudflare.com^
+@@||bedrock-runtime.*.amazonaws.com^
+@@||openai.azure.com^
+
 ! --- OpenAI / ChatGPT ---
 @@||openai.com^
 @@||chatgpt.com^
@@ -63,7 +49,7 @@
 @@||claude.ai^
 @@||claude.com^
 
-! --- Other Major AI Platforms (xAI, DeepSeek, Mistral, Perplexity, Copilot) ---
+! --- Other Major AI Platforms ---
 @@||x.ai^
 @@||grok.com^
 @@||deepseek.com^
